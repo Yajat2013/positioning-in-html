@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: lightyellow;
+            padding: 65px 30px 30px 30px;
+            min-height: 1800px;
+        }
+        h1, h2{ 
+            text-align: center;
+            color: darkblue;}
+
+       .topbar{
+        position:fixed;
+        top:0;
+        left:0;
+        right:0;
+        background-color: darkorange;
+        color:aliceblue;
+        padding: 10px 20px;
+       }
+       
+       .listitem{
+        position: relative;
+        background-color: white;
+        border: 1px solid darkorange;
+        padding: 10px 20px;
+        margin: 10px 0;
+       }
+
+       .special-note{
+        position:relative;
+        left: 30px;
+        background-color: gold;
+        padding: 10px 20px;
+
+       }
+
+       .pet-card{
+        position: relative;
+        background-color: lightblue;
+        padding: 10px 20px;
+        margin: 10px 0;
+        border: 1px solid darkblue;
+       }
+
+
+       .badge{
+        position:absolute;
+        top: 8px;
+        right: 8px;
+        background-color: darkorange;
+        color: white;
+        padding: 4px 8px;
+       }
+
+       .selectlabel{
+        position:sticky;
+        top:55px;
+         background-color: darkorange;
+         color:aliceblue;
+         padding: 10px 20px;
+         margin: 10px 0;
+       }
+    </style>
+</head>
+<body>
+    <div class="topbar">
+        <h1>Positioning</h1>
+    </div>
+
+    <h2>Relative Positioning</h2>
+    <div class="listitem">
+        This is a list item with relative positioning.
+        <div class="special-note">This is a special note positioned relative to the list item.</div>
+    </div>
+
+    <h2>Absolute Positioning</h2>
+    <div class="pet-card">
+        This is a pet card with absolute positioning.
+        <div class="badge">New</div>
+    </div>
+
+    <h2>Sticky Positioning</h2>
+    <label class="selectlabel" for="pets">Choose a pet:</label>
+    <select id="pets" name="pets">
+        <option value="dog">Dog</option>
+        <option value="cat">Cat</option>
+        <option value="hamster">Hamster</option>
+        <option value="parrot">Parrot</option>
+        </select>
+</body>
+</html>
